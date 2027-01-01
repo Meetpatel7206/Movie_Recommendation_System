@@ -1,0 +1,11 @@
+movieId,title,genres,Predicted Rating
+1242,Glory (1989),Drama|War,5.0
+1219,Psycho (1960),Crime|Horror,5.0
+1387,Jaws (1975),Action|Horror,5.0
+1193,One Flew Over the Cuckoo's Nest (1975),Drama,5.0
+1200,Aliens (1986),Action|Adventure|Horror|Sci-Fi,5.0
+2804,"Christmas Story, A (1983)",Children|Comedy,5.0
+1997,"Exorcist, The (1973)",Horror|Mystery,5.0
+3949,Requiem for a Dream (2000),Drama,5.0
+4002,"Planes, Trains & Automobiles (1987)",Comedy,5.0
+4720,"Others, The (2001)",Drama|Horror|Mystery|Thriller,5.0
